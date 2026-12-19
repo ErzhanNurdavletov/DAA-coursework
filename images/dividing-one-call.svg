@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="28" y="38" font-family="Arial" font-size="24" font-weight="bold">Dividing by two: one recursive call</text>
+  <g font-family="Arial" font-size="18" text-anchor="middle" fill="#14532d" stroke="#16a34a" stroke-width="2">
+    <rect x="40" y="90" width="150" height="64" rx="8" fill="#f0fdf4"/><text x="115" y="116" stroke="none">level 0</text><text x="115" y="141" stroke="none">size n</text>
+    <rect x="240" y="90" width="150" height="64" rx="8" fill="#f0fdf4"/><text x="315" y="116" stroke="none">level 1</text><text x="315" y="141" stroke="none">size n/2</text>
+    <rect x="440" y="90" width="150" height="64" rx="8" fill="#f0fdf4"/><text x="515" y="116" stroke="none">level 2</text><text x="515" y="141" stroke="none">size n/4</text>
+    <rect x="640" y="90" width="90" height="64" rx="8" fill="#f0fdf4"/><text x="685" y="116" stroke="none">...</text><text x="685" y="141" stroke="none">1</text>
+  </g>
+  <g stroke="#475569" stroke-width="2" marker-end="url(#b)"><path d="M190 122h45"/><path d="M390 122h45"/><path d="M590 122h45"/></g>
+  <defs><marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8" fill="#475569"/></marker></defs>
+  <text x="35" y="225" font-family="Arial" font-size="18" fill="#334155">T(n)=T(n/2)+1: level cost 1, total Theta(log n)</text>
+  <text x="35" y="265" font-family="Arial" font-size="18" fill="#334155">T(n)=T(n/2)+n: level costs n, n/2, n/4, ...</text>
+  <text x="35" y="295" font-family="Arial" font-size="18" fill="#334155">Their geometric sum is Theta(n).</text>
+</svg>

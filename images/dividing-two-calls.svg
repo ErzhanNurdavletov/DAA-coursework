@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+  <rect width="720" height="360" fill="#ffffff"/>
+  <text x="28" y="38" font-family="Arial" font-size="24" font-weight="bold">T(n) = 2T(n/2) + n</text>
+  <g stroke="#64748b" stroke-width="2" fill="none"><path d="M360 100L220 175M360 100L500 175M220 215L145 275M220 215L295 275M500 215L425 275M500 215L575 275"/></g>
+  <g font-family="Arial" font-size="18" text-anchor="middle" fill="#172554" stroke="#ea580c" stroke-width="2">
+    <circle cx="360" cy="85" r="34" fill="#fff7ed"/><text x="360" y="91" stroke="none">n</text>
+    <circle cx="220" cy="195" r="30" fill="#fff7ed"/><text x="220" y="201" stroke="none">n/2</text>
+    <circle cx="500" cy="195" r="30" fill="#fff7ed"/><text x="500" y="201" stroke="none">n/2</text>
+    <circle cx="145" cy="295" r="26" fill="#fff7ed"/><text x="145" y="301" stroke="none">n/4</text>
+    <circle cx="295" cy="295" r="26" fill="#fff7ed"/><text x="295" y="301" stroke="none">n/4</text>
+    <circle cx="425" cy="295" r="26" fill="#fff7ed"/><text x="425" y="301" stroke="none">n/4</text>
+    <circle cx="575" cy="295" r="26" fill="#fff7ed"/><text x="575" y="301" stroke="none">n/4</text>
+  </g>
+  <text x="28" y="135" font-family="Arial" font-size="16" fill="#334155">At level i: 2^i calls, each does n/2^i work</text>
+  <text x="28" y="160" font-family="Arial" font-size="16" fill="#334155">Total per level = n; about log n levels</text>
+</svg>
